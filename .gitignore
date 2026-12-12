@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+kaggle.json
+.DS_Store
+Thumbs.db
+
+data/raw/*.csv
+data/processed/*.csv

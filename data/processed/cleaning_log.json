@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-12T11:04:57.811735+00:00",
+  "raw_transaction_rows": 2595732,
+  "clean_transaction_rows": 2581266,
+  "exact_duplicates_removed": 0,
+  "invalid_zero_or_negative_qty_removed": 14466,
+  "missing_sales_values_imputed": 0,
+  "extreme_price_outliers_capped": 58365,
+  "iqr_upper_unit_price_fence": 8.96,
+  "raw_product_rows": 92353,
+  "clean_product_rows": 92353,
+  "total_clean_net_sales": 7738929.52,
+  "total_discount_burn": 1430628.8,
+  "promo_transaction_share_pct": 50.92
+}

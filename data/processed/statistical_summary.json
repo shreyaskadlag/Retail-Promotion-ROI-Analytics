@@ -1,0 +1,15 @@
+{
+  "total_baskets": 275889,
+  "avg_promo_basket": 32.04,
+  "avg_full_price_basket": 7.58,
+  "promo_basket_lift_pct": 322.74,
+  "promo_mannwhitney_p_value": 0.0,
+  "avg_targeted_basket": 30.41,
+  "avg_control_basket": 27.15,
+  "targeted_basket_lift_pct": 12.01,
+  "targeted_mannwhitney_p_value": 2.938960246947993e-118,
+  "top_revenue_department": "GROCERY",
+  "highest_burn_department": "VIDEO RENTAL",
+  "highest_burn_pct": 37.62,
+  "total_households_segmented": 2500
+}
